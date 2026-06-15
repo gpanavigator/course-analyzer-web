@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja"><section></section>
+<head>
+<meta charset="UTF-8">
+<title>履修分析アプリ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>履修分析アプリ</h1>
+
+<p>科目名</p>
+<textarea id="subjects" rows="5" cols="50">
+英語,中国語,経営学
+</textarea>
+
+<p>点数</p>
+<textarea id="scores" rows="5" cols="50">
+90,80,70
+</textarea>
+
+<br><br>
+
+<button onclick="analyze()">
+分析
+</button>
+
+<hr>
+
+<pre id="result"></pre>
+
+<script src="app.js"></script>
+
+</body>
+</html>
